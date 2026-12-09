@@ -7,7 +7,7 @@ import discord
 from discord import app_commands
 from discord.ext import commands
 
-import ATIR_SPAMMER as spammer_core
+import spammer_core
 from database import DB_PATH, db_init, get_credits, add_credits
 
 DISCORD_TOKEN = os.getenv("DISCORD_TOKEN", "")
