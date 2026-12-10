@@ -1,6 +1,5 @@
 import sqlite3
 
-
 DB_PATH = "assi_v4.db"
 
 
@@ -13,25 +12,6 @@ def db_init() -> None:
             CREATE TABLE IF NOT EXISTS users (
                 user_id TEXT PRIMARY KEY,
                 credits INTEGER NOT NULL DEFAULT 0
-            )
-            """
-        )
-        cur.execute(
-            """
-            CREATE TABLE IF NOT EXISTS stock_categories (
-                id INTEGER PRIMARY KEY AUTOINCREMENT,
-                name TEXT NOT NULL,
-                price INTEGER NOT NULL DEFAULT 1
-            )
-            """
-        )
-        cur.execute(
-            """
-            CREATE TABLE IF NOT EXISTS stock_accounts (
-                id INTEGER PRIMARY KEY AUTOINCREMENT,
-                category_id INTEGER NOT NULL,
-                account_data TEXT NOT NULL,
-                is_sold INTEGER NOT NULL DEFAULT 0
             )
             """
         )
